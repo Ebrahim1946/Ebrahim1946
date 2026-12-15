@@ -11,7 +11,7 @@ I build ML systems and sports analytics: ETL pipelines over 1M+ play-by-play eve
 ## Selected projects
 
 - **LLM Fine-Tuning & Alignment** — LoRA fine-tuning of RoBERTa (73.7% dev accuracy), SFT + DPO on SmolLM-360M.
-- **GameNite95** — Multiplayer game-night web app (TypeScript, React, Socket.IO, Node.js, MongoDB) with 80% test coverage.
+- [**GameNite95**](https://github.com/Ebrahim1946/GameNite95) — Multiplayer game-night web app (TypeScript, React, Socket.IO, Node.js, MongoDB) with 80% test coverage.
 - **Toyota Human Support Robot** — ROS motion planning and sensor fusion in C++ on a real robot.
 - **FPGA Processor Design** — Custom CPU in Verilog on a Xilinx PYNQ-Z2 FPGA.
 
