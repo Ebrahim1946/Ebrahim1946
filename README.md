@@ -21,6 +21,6 @@ Python · C/C++ · SQL · Java · JavaScript · TypeScript · React · PyTorch �
 
 ## Contact
 
-- LinkedIn: [ebrahim-naveed-28511b1b2](https://www.linkedin.com/in/ebrahim-naveed-28511b1b2)
+- LinkedIn: [ebrahim-naveed](https://www.linkedin.com/in/ebrahim-naveed-28511b1b2)
 - Email: ebrahimnaveed1946@gmail.com
 - Location: Boston, MA
